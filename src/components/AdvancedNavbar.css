@@ -1,0 +1,39 @@
+.advanced-navbar {
+  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  border-bottom: 4px solid #145a32;
+  width: 100%;
+}
+
+.advanced-navbar__container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+}
+
+.advanced-navbar__menu {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.advanced-navbar__logo {
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+
+.minecraft-nav-link {
+  background: rgba(255,255,255,0.1) !important;
+  border: 2px solid transparent !important;
+  margin: 0 5px;
+  transition: all 0.3s ease !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Resto del código del navbar permanece igual... */

@@ -1,0 +1,107 @@
+.advanced-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  gap: 8px;
+  text-decoration: none;
+  outline: none;
+}
+
+.advanced-btn:focus {
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+/* Variantes */
+.advanced-btn--primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.advanced-btn--primary:hover:not(.advanced-btn--disabled):not(.advanced-btn--loading) {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.advanced-btn--secondary {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.advanced-btn--secondary:hover:not(.advanced-btn--disabled):not(.advanced-btn--loading) {
+  background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(245, 87, 108, 0.4);
+}
+
+.advanced-btn--danger {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+  color: white;
+}
+
+.advanced-btn--danger:hover:not(.advanced-btn--disabled):not(.advanced-btn--loading) {
+  background: linear-gradient(135deg, #ee5a24 0%, #ff6b6b 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 107, 0.4);
+}
+
+/* Tamaños */
+.advanced-btn--small {
+  padding: 8px 16px;
+  font-size: 12px;
+}
+
+.advanced-btn--medium {
+  padding: 12px 24px;
+  font-size: 14px;
+}
+
+.advanced-btn--large {
+  padding: 16px 32px;
+  font-size: 16px;
+}
+
+/* Estados */
+.advanced-btn--disabled {
+  background: #cccccc !important;
+  color: #666666 !important;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+.advanced-btn--loading {
+  cursor: wait;
+  opacity: 0.8;
+}
+
+.advanced-btn--loading .advanced-btn__content {
+  opacity: 0.7;
+}
+
+.advanced-btn__spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid currentColor;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.advanced-btn__content {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
